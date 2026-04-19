@@ -1,0 +1,10 @@
+{
+  "/results/page": "app/results/page.js",
+  "/api/search/route": "app/api/search/route.js",
+  "/api/auth/[...nextauth]/route": "app/api/auth/[...nextauth]/route.js",
+  "/page": "app/page.js",
+  "/api/currency/route": "app/api/currency/route.js",
+  "/api/weather/route": "app/api/weather/route.js",
+  "/api/geocode/route": "app/api/geocode/route.js",
+  "/saved/page": "app/saved/page.js"
+}
